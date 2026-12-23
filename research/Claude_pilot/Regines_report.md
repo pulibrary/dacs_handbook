@@ -100,7 +100,7 @@ Among the most important lessons I learned from experimenting are these:
 1. It's all about the context. And the memory.
 
    Claude will be as focused and efficient as the things it knows about your specific project. Going in, it knows a lot about a lot of things, but
-   targeting its background knowledge early on makes it perform that much more efficiently. I've also learned to not only give it the relevant repos,
+   targeting its background knowledge early on makes it perform that much more efficiently. I've learned to not only give it the relevant repos,
    tickets, and related projects in my first prompt, but also to allow it to write to memory. This helps with things like my user preferences (e.g.
    "user makes her own commits") but also with maintaining a long arc in my work, because it allows Claude to come back to prior work with me and build
    on it using its memory file(s). Curating that memory (especially excising things I don't want or need it to remember) is now part of my routine work
